@@ -75,8 +75,8 @@ sudo apt install libsoapysdr-dev soapysdr-tools \
                  soapysdr-module-bladerf     # -rtlsdr, -hackrf also exist
 
 # 3. Build and install.
-git clone https://github.com/paulgclark/phosphene.git
-cd phosphene
+git clone https://github.com/paulgclark/phosphene-sdr.git
+cd phosphene-sdr
 bash scripts/install.sh
 ```
 
@@ -130,8 +130,8 @@ brew install soapysdr
 brew install soapyrtlsdr soapyhackrf limesuite   # pick the ones you actually have
 
 # 3. Build and install.
-git clone https://github.com/paulgclark/phosphene.git
-cd phosphene
+git clone https://github.com/paulgclark/phosphene-sdr.git
+cd phosphene-sdr
 bash scripts/install.sh
 ```
 
